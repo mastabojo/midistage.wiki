@@ -2,4 +2,12 @@ h1. Midistage
 
 A utility to control Midi hardware devices (focused on Midi keyboards and Midi modules) on stage.
 
-You can prepare various set lists, each set list containing settings for songs in advance. Then on the gig select a required set list and selecting each song you set all your Midi hardware as required for that song.
+You can prepare various set lists in advance, each set list containing settings for unlimited songs. Then on the gig select a required set list and selecting each song you set all your Midi hardware as required for that song.
+
+h2. Requirements
+
+* Apache2
+* PHP5
+* Python2
+* SQLite
+* USB Midi interface(s)
